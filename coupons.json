@@ -1,0 +1,112 @@
+[
+  {
+    "platform": "swiggy",
+    "code": "SWIGGYIT",
+    "type": "flat",
+    "value": 200,
+    "cap": 200,
+    "min_order": 499,
+    "stack": "promo",
+    "note": "Select restaurants"
+  },
+  {
+    "platform": "swiggy",
+    "code": "FLAT175",
+    "type": "flat",
+    "value": 175,
+    "cap": 175,
+    "min_order": 399,
+    "stack": "promo",
+    "note": "Once per 2 hrs"
+  },
+  {
+    "platform": "swiggy",
+    "code": "FLAT75",
+    "type": "flat",
+    "value": 75,
+    "cap": 75,
+    "min_order": 199,
+    "stack": "promo",
+    "note": "Select restaurants"
+  },
+  {
+    "platform": "swiggy",
+    "code": "TRYNEW",
+    "type": "percent",
+    "value": 50,
+    "cap": 100,
+    "min_order": 159,
+    "stack": "promo",
+    "note": "Up to 50% off"
+  },
+  {
+    "platform": "swiggy",
+    "code": "PNBCC",
+    "type": "percent",
+    "value": 15,
+    "cap": 500,
+    "min_order": 399,
+    "stack": "bank",
+    "note": "PNB Credit Card"
+  },
+  {
+    "platform": "swiggy",
+    "code": "SAMSUNGPAY",
+    "type": "flat",
+    "value": 50,
+    "cap": 50,
+    "min_order": 199,
+    "stack": "bank",
+    "note": "Samsung Pay UPI"
+  },
+  {
+    "platform": "zomato",
+    "code": "AXISNEO",
+    "type": "percent",
+    "value": 40,
+    "cap": 120,
+    "min_order": 200,
+    "stack": "bank",
+    "note": "Axis Neo CC"
+  },
+  {
+    "platform": "zomato",
+    "code": "PAYTMPROMO",
+    "type": "flat",
+    "value": 50,
+    "cap": 50,
+    "min_order": 299,
+    "stack": "bank",
+    "note": "Paytm UPI"
+  },
+  {
+    "platform": "toing",
+    "code": "MBKNEW",
+    "type": "flat",
+    "value": 150,
+    "cap": 150,
+    "min_order": 199,
+    "stack": "bank",
+    "note": "MobiKwik UPI cashback"
+  },
+  {
+    "platform": "toing",
+    "code": "PAYTMNEW",
+    "type": "flat",
+    "value": 125,
+    "cap": 125,
+    "min_order": 99,
+    "stack": "bank",
+    "note": "Paytm UPI cashback"
+  },
+  {
+    "platform": "toing",
+    "code": "AXIS150",
+    "type": "percent",
+    "value": 25,
+    "cap": 150,
+    "min_order": 400,
+    "stack": "bank",
+    "note": "Axis Delight Debit Card"
+  }
+]
