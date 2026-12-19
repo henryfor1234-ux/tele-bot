@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: foodsaver-live
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    disk:
+      name: foodsaver-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: SWIGGY_CLIENT_ID
+        sync: false
+      - key: SWIGGY_REDIRECT_URI
+        sync: false
+      - key: FERNET_KEY
+        sync: false
+      - key: DB_PATH
+        value: /var/data/foodsaver.sqlite3
